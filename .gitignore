@@ -1,0 +1,8 @@
+/build/
+/install/
+*.root
+__pycache__/
+*.pyc
+*~
+\#*\#
+.\#*
